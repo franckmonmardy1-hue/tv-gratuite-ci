@@ -43,8 +43,8 @@ body{font-family:system-ui,sans-serif;background:var(--dark);color:var(--text);m
 .nav-btn .nav-label{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;}
 .btn-direct{background:linear-gradient(135deg,#3a0060,#a855f7);border-bottom:4px solid #6d28d9;}
 .btn-ci{background:linear-gradient(135deg,#4a1a00,#f97316);border-bottom:4px solid #c2410c;}
-.btn-intl{background:linear-gradient(135deg,#1a1a4a,#3b82f6);border-bottom:4px solid #1d4ed8;}
 .btn-afrique{background:linear-gradient(135deg,#1a4a1a,#22c55e);border-bottom:4px solid #15803d;}
+.btn-intl{background:linear-gradient(135deg,#1a1a4a,#3b82f6);border-bottom:4px solid #1d4ed8;}
 .btn-programme{background:linear-gradient(135deg,#4a3a00,#c9a84c);border-bottom:4px solid #8b6914;color:#000;grid-column:span 2;}
 .page{display:none;padding:16px;}
 .page.active{display:block;}
@@ -73,13 +73,6 @@ body{font-family:system-ui,sans-serif;background:var(--dark);color:var(--text);m
 .guide-day{flex:0 0 auto;padding:8px 14px;border-radius:10px;background:var(--dark3);border:1px solid var(--border);font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;
   box-shadow:0 3px 0 rgba(0,0,0,0.3);}
 .guide-day.active{background:var(--purple);border-color:var(--purple);color:#fff;transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,0.3);}
-.info-card{background:var(--dark3);border:1px solid var(--border);border-radius:14px;padding:16px;margin-bottom:12px;}
-.info-title{font-size:15px;font-weight:700;margin-bottom:8px;color:var(--purple);}
-.info-text{font-size:13px;color:var(--muted);line-height:1.6;}
-.info-list{list-style:none;margin-top:8px;}
-.info-list li{padding:6px 0;border-bottom:1px solid var(--border);font-size:13px;}
-.info-list li:last-child{border-bottom:none;}
-.info-list li::before{content:"📺 ";margin-right:4px;}
 </style>
 </head><body>
 <div class="header">
@@ -116,12 +109,12 @@ body{font-family:system-ui,sans-serif;background:var(--dark);color:var(--text);m
   <input type="text" class="search-box" id="searchBox" placeholder="🔍 Rechercher une chaîne..."/>
   <div class="cat-title">🔴 EN DIRECT</div>
   <div class="channels" id="allChannels">
-    <a href="https://www.rti.ci" target="_blank" class="channel">
+    <a href="https://rtiplay.ci" target="_blank" class="channel">
       <div class="ch-icon" style="background:linear-gradient(135deg,#f97316,#ea580c);">📺</div>
       <div class="ch-info"><div class="ch-name">RTI 1</div><div class="ch-desc">Télévision nationale CI</div><span class="ch-badge live">🔴 Direct</span></div>
       <div class="ch-arrow">↗</div>
     </a>
-    <a href="https://www.rti.ci" target="_blank" class="channel">
+    <a href="https://rtiplay.ci" target="_blank" class="channel">
       <div class="ch-icon" style="background:linear-gradient(135deg,#3b82f6,#1d4ed8);">📺</div>
       <div class="ch-info"><div class="ch-name">RTI 2</div><div class="ch-desc">Divertissement & sport CI</div><span class="ch-badge live">🔴 Direct</span></div>
       <div class="ch-arrow">↗</div>
@@ -196,6 +189,11 @@ body{font-family:system-ui,sans-serif;background:var(--dark);color:var(--text);m
       <div class="ch-info"><div class="ch-name">France Info TV</div><div class="ch-desc">Info en continu France</div><span class="ch-badge free">✅ Gratuit</span></div>
       <div class="ch-arrow">↗</div>
     </a>
+    <a href="https://www.nhk.or.jp/nhkworld/fr/live/" target="_blank" class="channel">
+      <div class="ch-icon" style="background:linear-gradient(135deg,#dc2626,#ffffff);">📺</div>
+      <div class="ch-info"><div class="ch-name">NHK World</div><div class="ch-desc">Chaîne japonaise</div><span class="ch-badge intl">🌍 International</span></div>
+      <div class="ch-arrow">↗</div>
+    </a>
   </div>
 </div>
 
@@ -203,17 +201,17 @@ body{font-family:system-ui,sans-serif;background:var(--dark);color:var(--text);m
 <div class="page" id="page-ci">
   <div class="cat-title">🇨🇮 CHAÎNES IVOIRIENNES</div>
   <div class="channels">
-    <a href="https://www.rti.ci" target="_blank" class="channel">
+    <a href="https://rtiplay.ci" target="_blank" class="channel">
       <div class="ch-icon" style="background:linear-gradient(135deg,#f97316,#ea580c);">📺</div>
       <div class="ch-info"><div class="ch-name">RTI 1</div><div class="ch-desc">Chaîne nationale officielle</div><span class="ch-badge live">🔴 Direct</span></div>
       <div class="ch-arrow">↗</div>
     </a>
-    <a href="https://www.rti.ci" target="_blank" class="channel">
+    <a href="https://rtiplay.ci" target="_blank" class="channel">
       <div class="ch-icon" style="background:linear-gradient(135deg,#3b82f6,#1d4ed8);">📺</div>
       <div class="ch-info"><div class="ch-name">RTI 2</div><div class="ch-desc">Divertissement & sport</div><span class="ch-badge live">🔴 Direct</span></div>
       <div class="ch-arrow">↗</div>
     </a>
-    <a href="https://www.rti.ci" target="_blank" class="channel">
+    <a href="https://rtiplay.ci" target="_blank" class="channel">
       <div class="ch-icon" style="background:linear-gradient(135deg,#22c55e,#15803d);">📺</div>
       <div class="ch-info"><div class="ch-name">La 3 CI</div><div class="ch-desc">Troisième chaîne RTI</div><span class="ch-badge free">✅ Gratuit</span></div>
       <div class="ch-arrow">↗</div>
@@ -313,11 +311,6 @@ body{font-family:system-ui,sans-serif;background:var(--dark);color:var(--text);m
     <a href="https://www.youtube.com/@GhanaTV" target="_blank" class="channel">
       <div class="ch-icon" style="background:linear-gradient(135deg,#ef4444,#f97316);">▶️</div>
       <div class="ch-info"><div class="ch-name">GTV Ghana</div><div class="ch-desc">GH — Ghana Television</div><span class="ch-badge afr">🌍 Afrique</span></div>
-      <div class="ch-arrow">↗</div>
-    </a>
-    <a href="https://www.youtube.com/@AlAhramonline" target="_blank" class="channel">
-      <div class="ch-icon" style="background:linear-gradient(135deg,#dc2626,#ffffff);">▶️</div>
-      <div class="ch-info"><div class="ch-name">Nile TV Egypte</div><div class="ch-desc">EG — Chaîne nationale</div><span class="ch-badge afr">🌍 Afrique</span></div>
       <div class="ch-arrow">↗</div>
     </a>
   </div>
@@ -433,11 +426,6 @@ body{font-family:system-ui,sans-serif;background:var(--dark);color:var(--text);m
     <a href="https://www.nhk.or.jp/nhkworld/fr/live/" target="_blank" class="channel">
       <div class="ch-icon" style="background:linear-gradient(135deg,#dc2626,#ffffff);">📺</div>
       <div class="ch-info"><div class="ch-name">NHK World</div><div class="ch-desc">Chaîne japonaise</div><span class="ch-badge intl">🌍 International</span></div>
-      <div class="ch-arrow">↗</div>
-    </a>
-    <a href="https://www.france.tv/france-o/direct" target="_blank" class="channel">
-      <div class="ch-icon" style="background:linear-gradient(135deg,#059669,#047857);">📺</div>
-      <div class="ch-info"><div class="ch-name">France Ô</div><div class="ch-desc">Outre-mer & diversité</div><span class="ch-badge free">✅ Gratuit</span></div>
       <div class="ch-arrow">↗</div>
     </a>
     <a href="https://www.reuters.com/video/live/" target="_blank" class="channel">
