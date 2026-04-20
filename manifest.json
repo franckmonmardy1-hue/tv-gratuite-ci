@@ -1,0 +1,18 @@
+{
+  "name": "TV Gratuite CI",
+  "short_name": "TV Gratuite",
+  "description": "Chaînes gratuites · Direct · Programme TV",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0C0F",
+  "theme_color": "#a855f7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-tvgratuite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
